@@ -7,7 +7,7 @@ export const AccountProvider = ({ children }) => {
 
   const addAccount = (account) => setAccounts([account, ...accounts]);
   const updateAccount = (updatedAcc) => {
-    setAccounts(accounts.map(acc => acc.id === updatedAcc.id ? updatedAcc : acc));
+    setAccounts(accounts.map(acc => acc.id === updatedAcc.id ? updatedAcc : acc ));
   };
   const deleteAccount = (id) => setAccounts(accounts.filter(acc => acc.id !== id));
 

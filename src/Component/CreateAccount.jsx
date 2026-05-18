@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Input from './UI/Input';
 import Button from './UI/Button';
 import { useAccounts } from './AccountContext';
- // আপনার পাথ ঠিক করে নিন
+ 
 
 export default function CreateAccount({ onClose }) {
   const { addAccount } = useAccounts();
